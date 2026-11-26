@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — Brasa Hub</title>
+  <meta
+    name="description"
+    content="Política de Privacidade do Brasa Hub, incluindo o uso dos dados do Google Drive para backup automático e restauração."
+  />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/icon.png" alt="Logo Brasa Hub" width="38" height="38" />
+        <span>
+          Brasa Hub
+          <span class="brand-sub">Gestor &amp; Totem Quiosque</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html">Início</a>
+        <a href="./privacidade.html" class="active">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-shell">
+    <div class="container">
+      <article class="doc-card">
+        <h1>Política de Privacidade — Brasa Hub</h1>
+        <p class="doc-meta">
+          Última atualização: 26 de novembro de 2026 · Responsável: Brasa Hub
+          (<a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a>)
+        </p>
+
+        <p>
+          Esta Política de Privacidade descreve como o aplicativo desktop <strong>Brasa Hub</strong>
+          coleta, utiliza, armazena e protege informações, com atenção especial aos dados acessados
+          quando o usuário opta por conectar sua conta do <strong>Google Drive</strong> para realizar
+          backups automáticos.
+        </p>
+
+        <h2>1. Armazenamento local dos dados do estabelecimento</h2>
+        <p>
+          O Brasa Hub foi projetado para operar localmente no computador do estabelecimento
+          (Terminal Gestor). Os dados operacionais — como cardápio, fotos de produtos, histórico de
+          pedidos, cadastro de clientes e configurações — são armazenados em um banco de dados local
+          (SQLite) no próprio computador do cliente.
+        </p>
+
+        <h2>2. Dados acessados na integração opcional com o Google Drive</h2>
+        <p>
+          O uso do Google Drive é totalmente opcional e iniciado apenas quando o administrador clica
+          em <strong>Conectar com o Google</strong> em <em>Configurações → Backup</em>. Ao autorizar
+          o acesso via OAuth 2.0, o Brasa Hub solicita somente os dois escopos mínimos abaixo:
+        </p>
+        <ul>
+          <li>
+            <code>https://www.googleapis.com/auth/drive.file</code> — permite exclusivamente criar a
+            pasta <strong>Brasa Hub Backups</strong> no Google Drive do usuário, enviar cópias de
+            segurança (<code>backup-*.zip</code>) geradas pelo aplicativo, listar e baixar essas
+            cópias para restauração e remover cópias antigas criadas pelo próprio Brasa Hub conforme
+            a regra de retenção configurada pelo usuário. O aplicativo <strong>não</strong> consegue
+            ler, editar ou apagar outros arquivos existentes no Google Drive do usuário.
+          </li>
+          <li>
+            <code>https://www.googleapis.com/auth/userinfo.email</code> — permite consultar o
+            endereço de e-mail da conta Google autorizada apenas para exibi-lo na tela de
+            Configurações, confirmando qual conta está conectada ao backup.
+          </li>
+        </ul>
+
+        <div class="info-box">
+          <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong><br />
+          O uso e a transferência pelo <strong>Brasa Hub</strong> de informações recebidas por meio
+          das APIs do Google seguem integralmente a
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Política de Dados do Usuário dos Serviços de API do Google (Google API Services User Data Policy)</a>,
+          incluindo os requisitos de <strong>Uso Limitado (Limited Use)</strong>.
+        </div>
+
+        <h2>3. Como os tokens e backups são protegidos</h2>
+        <ul>
+          <li>
+            <strong>Tokens OAuth locais e criptografados:</strong> os tokens de acesso e renovação
+            (<code>access_token</code> e <code>refresh_token</code>) são armazenados exclusivamente
+            no computador local do estabelecimento, criptografados com a proteção nativa do sistema
+            operacional (Windows DPAPI via Electron <code>safeStorage</code>).
+          </li>
+          <li>
+            <strong>Sem armazenamento em servidores próprios:</strong> o Brasa Hub não armazena os
+            arquivos de backup nem os tokens OAuth dos usuários em servidores externos. Nosso serviço
+            auxiliar de autenticação atua apenas na troca e renovação segura do código OAuth 2.0
+            (PKCE) diretamente com o Google, sem persistir tokens ou dados do Google Drive.
+          </li>
+          <li>
+            <strong>Comunicação criptografada:</strong> toda comunicação com as APIs do Google e com
+            o serviço de verificação de licença ocorre exclusivamente via HTTPS/TLS.
+          </li>
+        </ul>
+
+        <h2>4. Compartilhamento e uso de dados</h2>
+        <p>
+          O Brasa Hub <strong>não vende, aluga, transfere nem compartilha</strong> dados de usuários
+          Google com terceiros, anunciantes ou corretores de dados. Os dados obtidos das APIs do
+          Google também <strong>não</strong> são utilizados para publicidade, criação de perfis ou
+          treinamento de modelos de inteligência artificial (IA/ML).
+        </p>
+
+        <h2>5. Verificação de licença</h2>
+        <p>
+          Para validar a licença ativa do software, o Terminal Gestor envia ao servidor de
+          licenciamento apenas a chave de licença informada, um identificador criptográfico anônimo
+          da máquina (hash SHA-256) e a versão instalada do aplicativo.
+        </p>
+
+        <h2>6. Retenção, revogação e exclusão de dados</h2>
+        <ul>
+          <li>
+            <strong>Desconectar pelo aplicativo:</strong> em <em>Configurações → Backup</em>, clique
+            em <strong>Desconectar</strong> para revogar o token junto ao Google e apagar
+            imediatamente as credenciais locais do computador.
+          </li>
+          <li>
+            <strong>Revogar pela Conta Google:</strong> você também pode revogar o acesso do Brasa
+            Hub a qualquer momento em
+            <a
+              href="https://myaccount.google.com/permissions"
+              target="_blank"
+              rel="noopener noreferrer"
+            >myaccount.google.com/permissions</a>.
+          </li>
+          <li>
+            <strong>Exclusão dos backups:</strong> os arquivos <code>.zip</code> permanecem sob seu
+            controle total na pasta local configurada e na pasta <strong>Brasa Hub Backups</strong>
+            do seu próprio Google Drive, podendo ser excluídos manualmente por você a qualquer
+            momento.
+          </li>
+        </ul>
+
+        <h2>7. Contato e solicitações sobre privacidade</h2>
+        <p>
+          Em caso de dúvidas sobre esta Política de Privacidade ou solicitações relacionadas aos seus
+          dados, entre em contato pelo e-mail
+          <a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Brasa Hub</strong> · Suporte:
+        <a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Início</a>
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

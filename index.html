@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brasa Hub — Sistema Unificado para Restaurantes</title>
+  <meta
+    name="description"
+    content="Brasa Hub é um sistema desktop unificado (Terminal Gestor e Totem Quiosque) para gestão de pedidos, PDV, cardápio, impressão térmica e backup automático com Google Drive."
+  />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/icon.png" alt="Logo Brasa Hub" width="38" height="38" />
+        <span>
+          Brasa Hub
+          <span class="brand-sub">Gestor &amp; Totem Quiosque</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html" class="active">Início</a>
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Aplicativo Desktop para Windows</span>
+        <h1>Brasa Hub — Gestão de Caixa, Pedidos e Autoatendimento para Restaurantes</h1>
+        <p class="lead">
+          O <strong>Brasa Hub</strong> unifica em um único aplicativo Windows o <strong>Terminal Gestor</strong>
+          (PDV, pedidos em tempo real, cardápio, clientes, impressão térmica e pagamentos) e o
+          <strong>Totem Quiosque</strong> de autoatendimento conectado pela rede local.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./privacidade.html">Ler Política de Privacidade</a>
+          <a class="btn btn-secondary" href="./termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card">
+            <h3>Terminal Gestor &amp; PDV</h3>
+            <p>
+              Operação local rápida com banco de dados SQLite, controle de pedidos, clientes,
+              cardápio com fotos, impressão térmica (58mm/80mm) e integração com maquininhas Stone.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Totem Quiosque em Rede Local</h3>
+            <p>
+              Autoatendimento em tela cheia pareado ao Terminal Gestor na rede interna do
+              restaurante, sincronizando cardápio, preços e pedidos em tempo real.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Backup Local e na Nuvem</h3>
+            <p>
+              Agendamento automático configurável por dias e horário, com cópias de segurança
+              locais em <code>.zip</code> e envio opcional para o Google Drive do próprio restaurante.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card accent-card">
+          <h2>Integração Opcional com o Google Drive</h2>
+          <p>
+            Para proteger o cardápio, as fotos dos produtos, o cadastro de clientes e o histórico de
+            pedidos contra falhas de hardware ou troca de computador, o usuário do Brasa Hub pode
+            conectar sua própria conta Google diretamente na aba <strong>Configurações → Backup</strong>.
+          </p>
+          <ul class="scope-list">
+            <li>
+              <strong>Acesso mínimo e restrito (<code>drive.file</code>):</strong> o Brasa Hub cria
+              e acessa exclusivamente a pasta <strong>Brasa Hub Backups</strong> e os arquivos
+              <code>backup-*.zip</code> gerados pelo próprio aplicativo. Nenhum outro arquivo do seu
+              Google Drive é lido ou modificado.
+            </li>
+            <li>
+              <strong>Identificação da conta conectada (<code>userinfo.email</code>):</strong> usado
+              apenas para exibir na tela do aplicativo qual endereço de e-mail Google está vinculado
+              aos backups.
+            </li>
+            <li>
+              <strong>Controle total do usuário:</strong> os tokens de autorização ficam salvos
+              criptografados somente no computador local do restaurante e podem ser revogados a
+              qualquer momento pelo botão <em>Desconectar</em> ou nas configurações da Conta Google.
+            </li>
+          </ul>
+          <p style="margin-top: 16px;">
+            Consulte todos os detalhes na nossa
+            <a href="./privacidade.html"><strong>Política de Privacidade</strong></a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Brasa Hub</strong> · Suporte:
+        <a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
