@@ -3,80 +3,476 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brasa Hub — Sistema Unificado para Restaurantes</title>
+  <title>Brasa Hub — Totem de Autoatendimento Stone &amp; Gestor de Pedidos com PDV</title>
   <meta
     name="description"
-    content="Brasa Hub é um sistema desktop unificado (Terminal Gestor e Totem Quiosque) para gestão de pedidos, PDV, cardápio, impressão térmica e backup automático com Google Drive."
+    content="Brasa Hub é o ecossistema completo para restaurantes e espetarias: Totem de Autoatendimento integrado à Maquininha Stone (Connect 2.0) e Gestor de Pedidos com PDV de Caixa em tempo real."
   />
+  <link rel="canonical" href="https://brasavivaoficial.com.br/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Brasa Hub · Brasa Viva" />
+  <meta property="og:title" content="Brasa Hub — Totem de Autoatendimento Stone &amp; Gestor de Pedidos com PDV" />
+  <meta
+    property="og:description"
+    content="Unifique Totem de Autoatendimento integrado à Maquininha Stone, Gestor de Pedidos em tempo real, PDV de Caixa ágil, impressão térmica 58/80mm e backup automático."
+  />
+  <meta property="og:url" content="https://brasavivaoficial.com.br/" />
+  <meta property="og:image" content="https://brasavivaoficial.com.br/assets/kiosk-hero.jpg" />
   <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./index.html">
-        <img class="brand-icon" src="./assets/icon.png" alt="Logo Brasa Hub" width="38" height="38" />
-        <span>
-          Brasa Hub
-          <span class="brand-sub">Gestor &amp; Totem Quiosque</span>
+        <img class="brand-icon" src="./assets/logo-escuro.png" alt="Logo Brasa Hub" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-title">Brasa Hub</span>
+          <span class="brand-sub">Brasa Viva · Gestor &amp; Totem</span>
         </span>
       </a>
       <nav class="nav" aria-label="Navegação principal">
-        <a href="./index.html" class="active">Início</a>
-        <a href="./privacidade.html">Política de Privacidade</a>
-        <a href="./termos.html">Termos de Uso</a>
+        <a href="#totem">Totem + Stone</a>
+        <a href="#gestor-pdv">Gestor &amp; PDV</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#recursos">Recursos</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="./privacidade.html">Privacidade</a>
+        <a href="./termos.html">Termos</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Aplicativo Desktop para Windows</span>
-        <h1>Brasa Hub — Gestão de Caixa, Pedidos e Autoatendimento para Restaurantes</h1>
-        <p class="lead">
-          O <strong>Brasa Hub</strong> unifica em um único aplicativo Windows o <strong>Terminal Gestor</strong>
-          (PDV, pedidos em tempo real, cardápio, clientes, impressão térmica e pagamentos) e o
-          <strong>Totem Quiosque</strong> de autoatendimento conectado pela rede local.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="./privacidade.html">Ler Política de Privacidade</a>
-          <a class="btn btn-secondary" href="./termos.html">Termos de Uso</a>
+    <!-- 2. High-Impact Dark Hero -->
+    <section class="hero-dark">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-dark">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.5 4.5-3 6.5-3 10a5 5 0 0 0 10 0c0-3.5-2.5-5.5-3-10-1 2-2.5 3-4 0Z"/></svg>
+            Ecossistema Windows para Restaurantes &amp; Espetarias
+          </span>
+          <h1>
+            Totem de Autoatendimento integrado à <span class="highlight">Maquininha Stone</span> + Gestor de Pedidos com PDV
+          </h1>
+          <p class="hero-lead">
+            O <strong>Brasa Hub</strong> conecta o salão ao caixa pela rede local sem depender de internet para vender. O cliente monta o pedido no Totem, paga direto na Stone e o pedido entra na hora no <strong>Gestor &amp; PDV</strong> com senha unificada e cupom térmico automático.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#totem">
+              Explorar o Sistema
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-ghost-dark" href="mailto:neemiasvascon.oficial@gmail.com?subject=Contato%20Brasa%20Hub">
+              Falar com a Equipe
+            </a>
+          </div>
+          <div class="hero-trust">
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              Stone Connect 2.0 Direto
+            </span>
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Cupom Térmico 58mm / 80mm
+            </span>
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+              SQLite Local + Rede Interna
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Prévia do ecossistema Totem Stone e Gestor PDV">
+          <div class="device-totem">
+            <div class="device-topbar">
+              <span class="device-dots"><span></span><span></span><span></span></span>
+              <span class="mono">TOTEM QUIOSQUE · LAN SYNC</span>
+            </div>
+            <div class="totem-hero-img-wrap">
+              <img src="./assets/kiosk-hero.jpg" alt="Espetinhos na brasa exibidos no Totem Brasa Hub" />
+              <div class="totem-hero-overlay">
+                <div class="totem-brand-badge">
+                  <img src="./assets/logo-escuro.png" alt="Brasa Viva" />
+                  <div>
+                    <strong>Brasa Viva</strong>
+                    <span>Toque para pedir</span>
+                  </div>
+                </div>
+                <span class="stone-pill">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Stone Connect 2.0
+                </span>
+              </div>
+            </div>
+            <div class="totem-menu-strip">
+              <div class="mini-item">
+                <div class="mini-item-name">Espeto Picanha na Brasa</div>
+                <div class="mini-item-price">R$ 18,90</div>
+              </div>
+              <div class="mini-item">
+                <div class="mini-item-name">Combo Jantinha Completa</div>
+                <div class="mini-item-price">R$ 29,90</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="device-pdv-card">
+            <div class="pdv-order-left">
+              <span class="order-code-badge">#001</span>
+              <div class="pdv-order-meta">
+                <strong>Gestor &amp; PDV · Novo pedido do Totem</strong>
+                <span>2x Picanha (Ao ponto) · Stone Crédito · 58/80mm impresso</span>
+              </div>
+            </div>
+            <span class="status-pill-paid">Pago na Stone</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 3. Pillar 1 — Totem de Autoatendimento + Maquininha Stone (Connect 2.0) -->
+    <section id="totem" class="section">
       <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Pilar 1 · Autoatendimento no Salão</span>
+          <h2>Totem de Autoatendimento + Maquininha Stone (Connect 2.0)</h2>
+          <p>
+            Interface touch em tela cheia para o cliente montar seu pedido com autonomia, pagar diretamente na maquininha Stone sem redigitar valores e retirar o cupom na hora.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Tela cheia adaptável (Retrato e Paisagem)</strong>
+                <span>Layout responsivo para totens verticais ou monitores touch horizontais, com sincronização em tempo real do cardápio pela rede local (LAN).</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Fotos em alta nitidez &amp; chips de observação rápida</strong>
+                <span>O cliente escolhe por foto e adiciona observações com um toque (<em>Ao ponto</em>, <em>Bem passado</em>, <em>Sem cebola</em>, <em>Molho à parte</em>).</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Identificação rápida por WhatsApp ou telefone</strong>
+                <span>Reconhece clientes já cadastrados pelo número e agiliza o atendimento e o histórico de pedidos no caixa.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Integração direta Stone Connect 2.0</strong>
+                <span>Envia o valor exato para a maquininha automaticamente em <strong>Crédito, Débito, Pix QR Code na tela da maquininha e Vale-Refeição</strong>, eliminando erros de digitação.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Cupom térmico 58mm/80mm + comprovante digital na tela</strong>
+                <span>Imprime automaticamente após a aprovação e exibe um comprovante digital pronto para foto caso a bobina esteja sem papel.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Painel de Manutenção protegido por PIN</strong>
+                <span>Acesso restrito para a equipe ajustar conexão LAN, testar impressora ou maquininha Stone sem sair do modo quiosque.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="pillar-visual">
+            <div class="ui-preview-card">
+              <div class="preview-header">
+                <span>Fluxo Totem + Stone Connect 2.0</span>
+                <span class="mono" style="color:#FF8E53;">ETAPA DE CHECKOUT</span>
+              </div>
+              <div class="preview-body">
+                <div>
+                  <div style="font-size:0.78rem; color:var(--muted-light); margin-bottom:8px;">Observações rápidas do cliente</div>
+                  <div class="chips-row">
+                    <span class="chip chip-active">Ao ponto</span>
+                    <span class="chip chip-active">Sem cebola</span>
+                    <span class="chip">Bem passado</span>
+                    <span class="chip">Molho à parte</span>
+                  </div>
+                </div>
+
+                <div class="stone-checkout-box">
+                  <div class="stone-checkout-top">
+                    <div>
+                      <div style="font-size:0.74rem; color:#86EFAC; text-transform:uppercase; font-weight:700;">Maquininha Stone Pareada</div>
+                      <div style="font-size:1.15rem; font-weight:700; color:#FFFFFF; margin-top:2px;">Total: R$ 48,80</div>
+                    </div>
+                    <span class="mono" style="font-size:0.75rem; color:#86EFAC;">SEM REDIGITAR</span>
+                  </div>
+                  <div class="stone-methods">
+                    <div class="stone-method">Crédito</div>
+                    <div class="stone-method">Débito</div>
+                    <div class="stone-method">Pix QR na Maquininha</div>
+                    <div class="stone-method">Vale-Refeição</div>
+                  </div>
+                </div>
+
+                <div class="receipt-note">
+                  <span>Impressão automática 58/80mm + fallback digital para foto</span>
+                  <span class="mono" style="color:#FFAD80;">PIN ADM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pillar 2 — Gestor de Pedidos & PDV de Caixa -->
+    <section id="gestor-pdv" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Pilar 2 · Central de Operação &amp; Caixa</span>
+          <h2>Gestor de Pedidos &amp; PDV de Caixa</h2>
+          <p>
+            O cérebro do restaurante no Windows: velocidade local em SQLite, fila única de pedidos entre balcão e Totem, métricas do dia e operação contínua em segundo plano.
+          </p>
+        </div>
+
+        <div class="pillar-grid reverse">
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>PDV de caixa ultra-rápido com atalhos de teclado</strong>
+                <span>Busque produtos, lance quantidades e finalize vendas no balcão sem tirar as mãos do teclado, com banco SQLite local instantâneo.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Pagamento dividido e cálculo automático de troco</strong>
+                <span>Combine dinheiro (com troco calculado na hora), Pix, cartão ou a própria maquininha Stone do caixa no mesmo pedido.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Sequência unificada #001 &amp; alerta sonoro em tempo real</strong>
+                <span>Pedidos do PDV e do Totem compartilham a mesma numeração sequencial e disparam aviso sonoro imediato no Gestor quando chegam do salão.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Métricas do dia &amp; histórico completo com reimpressão</strong>
+                <span>Acompanhe faturamento, ticket médio e divisão por meio de pagamento em tempo real, com filtros, gestão de status e reimpressão de cupons.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              </span>
+              <div class="feature-copy">
+                <strong>Modo bandeja (system tray) + Editor de Cardápio &amp; CRM</strong>
+                <span>Mantenha o servidor local ativo na bandeja do Windows para o Totem nunca cair, edite fotos com compressão automática e gerencie sua base de clientes.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="pillar-visual">
+            <div class="ui-preview-card light-frame">
+              <div class="preview-header">
+                <span>Terminal Gestor &amp; PDV</span>
+                <span class="status-pill-paid">Totem Online · LAN</span>
+              </div>
+              <div class="preview-body">
+                <div class="metrics-strip">
+                  <div class="metric-box">
+                    <div class="metric-label">Faturamento Hoje</div>
+                    <div class="metric-value">R$ 3.420</div>
+                  </div>
+                  <div class="metric-box">
+                    <div class="metric-label">Ticket Médio</div>
+                    <div class="metric-value">R$ 47,50</div>
+                  </div>
+                  <div class="metric-box">
+                    <div class="metric-label">Stone / Pix / Din</div>
+                    <div class="metric-value">62% · 26% · 12%</div>
+                  </div>
+                </div>
+
+                <div class="order-queue">
+                  <div class="order-row">
+                    <div class="order-row-left">
+                      <span class="order-code-badge">#001</span>
+                      <div>
+                        <div style="font-weight:700; font-size:0.9rem;">Jantinha + 2 Espetos</div>
+                        <div style="font-size:0.76rem; color:var(--muted);">Pago via Stone Crédito · Alerta sonoro</div>
+                      </div>
+                    </div>
+                    <span class="tag-source tag-totem">Totem</span>
+                  </div>
+                  <div class="order-row">
+                    <div class="order-row-left">
+                      <span class="order-code-badge">#002</span>
+                      <div>
+                        <div style="font-weight:700; font-size:0.9rem;">Combo Família + Refrigerante</div>
+                        <div style="font-size:0.76rem; color:var(--muted);">Dividido: R$ 50 Dinheiro + R$ 34,90 Pix</div>
+                      </div>
+                    </div>
+                    <span class="tag-source tag-pdv">PDV Caixa</span>
+                  </div>
+                </div>
+
+                <div class="shortcuts-bar">
+                  <span><span class="kbd">F2</span> Buscar item</span>
+                  <span><span class="kbd">F4</span> Pagamento</span>
+                  <span><span class="kbd">F8</span> Reimprimir</span>
+                  <span><span class="kbd">Tray</span> 2º Plano Ativo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Como Funciona na Prática -->
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Fluxo Operacional</span>
+          <h2>Como Funciona na Prática</h2>
+          <p>
+            Do toque do cliente na tela do Totem até a saída do pedido na cozinha em quatro passos contínuos, sem filas e sem erros de digitação.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3>Cliente monta o pedido no Totem</h3>
+            <p>Navega pelas categorias com fotos, seleciona adicionais ou observações rápidas e informa o WhatsApp se desejar.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3>Paga direto na Maquininha Stone</h3>
+            <p>O Totem envia o valor para a Stone Connect 2.0 automaticamente. O cliente aproxima ou insere o cartão ou lê o Pix QR na maquininha.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3>Entra no Gestor/PDV como #001</h3>
+            <p>Assim que aprovado, o pedido aparece na fila do Gestor pela rede local com código sequencial unificado e alerta sonoro.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">04</div>
+            <h3>Cupom térmico sai na hora</h3>
+            <p>A via da cozinha e do cliente são impressas automaticamente em 58mm ou 80mm, acelerando o preparo e a retirada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Ecossistema Completo -->
+    <section id="recursos" class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-dark">Infraestrutura &amp; Confiabilidade</span>
+          <h2>Ecossistema Completo para Operação Diária</h2>
+          <p>
+            Projetado para rodar o expediente inteiro com estabilidade local, controle centralizado e proteção automática dos seus dados.
+          </p>
+        </div>
+
         <div class="grid-3">
-          <article class="card">
-            <h3>Terminal Gestor &amp; PDV</h3>
-            <p>
-              Operação local rápida com banco de dados SQLite, controle de pedidos, clientes,
-              cardápio com fotos, impressão térmica (58mm/80mm) e integração com maquininhas Stone.
-            </p>
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Impressão Térmica 58/80mm</h3>
+            <p style="color:var(--muted-light);">Compatível com impressoras térmicas ESC/POS em 58mm e 80mm para cozinha, balcão e via do cliente no Totem.</p>
           </article>
-          <article class="card">
-            <h3>Totem Quiosque em Rede Local</h3>
-            <p>
-              Autoatendimento em tela cheia pareado ao Terminal Gestor na rede interna do
-              restaurante, sincronizando cardápio, preços e pedidos em tempo real.
-            </p>
+
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Cardápio Centralizado</h3>
+            <p style="color:var(--muted-light);">Cadastre categorias, preços, disponibilidade e fotos comprimidas automaticamente no Gestor com reflexo imediato no Totem.</p>
           </article>
-          <article class="card">
-            <h3>Backup Local e na Nuvem</h3>
-            <p>
-              Agendamento automático configurável por dias e horário, com cópias de segurança
-              locais em <code>.zip</code> e envio opcional para o Google Drive do próprio restaurante.
-            </p>
+
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Base de Clientes</h3>
+            <p style="color:var(--muted-light);">Histórico por telefone/WhatsApp integrado entre o atendimento de balcão no PDV e a identificação no Totem.</p>
+          </article>
+
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Operação em 2º Plano + Rede Local</h3>
+            <p style="color:var(--muted-light);">Mesmo minimizado na bandeja do Windows, o Gestor mantém a comunicação LAN ativa para o Totem continuar vendendo.</p>
+          </article>
+
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Segurança &amp; Licenciamento</h3>
+            <p style="color:var(--muted-light);">Comunicação criptografada via HTTPS/TLS, validação por hash anônimo de máquina e painel administrativo protegido por PIN.</p>
+          </article>
+
+          <article class="card" style="background:var(--charcoal-elevated); border-color:var(--charcoal-border);">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </span>
+            <h3 style="color:var(--ink-light);">Backup Automático (.zip + Drive)</h3>
+            <p style="color:var(--muted-light);">Agendamento automático por dias e horário com cópias locais em <code>.zip</code> e envio opcional para o Google Drive do restaurante.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 7. Transparência & Integração Opcional com Google Drive -->
+    <section id="backup" class="section">
       <div class="container">
-        <div class="card accent-card">
+        <div class="accent-card">
+          <span class="eyebrow">Transparência &amp; Privacidade</span>
           <h2>Integração Opcional com o Google Drive</h2>
           <p>
             Para proteger o cardápio, as fotos dos produtos, o cadastro de clientes e o histórico de
@@ -97,13 +493,15 @@
             </li>
             <li>
               <strong>Controle total do usuário:</strong> os tokens de autorização ficam salvos
-              criptografados somente no computador local do restaurante e podem ser revogados a
-              qualquer momento pelo botão <em>Desconectar</em> ou nas configurações da Conta Google.
+              criptografados localmente via <strong>Windows DPAPI</strong> (Electron <code>safeStorage</code>)
+              somente no computador do restaurante e podem ser revogados a qualquer momento pelo botão
+              <em>Desconectar</em> ou nas configurações da Conta Google.
             </li>
           </ul>
-          <p style="margin-top: 16px;">
+          <p style="margin-top: 18px; margin-bottom: 0;">
             Consulte todos os detalhes na nossa
-            <a href="./privacidade.html"><strong>Política de Privacidade</strong></a>.
+            <a href="./privacidade.html"><strong>Política de Privacidade</strong></a> e nos nossos
+            <a href="./termos.html"><strong>Termos de Uso</strong></a>.
           </p>
         </div>
       </div>
@@ -112,11 +510,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>Brasa Hub</strong> · Suporte:
-        <a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a>
+      <div class="footer-brand">
+        <strong>Brasa Hub · Brasa Viva</strong>
+        <span>Suporte: <a href="mailto:neemiasvascon.oficial@gmail.com">neemiasvascon.oficial@gmail.com</a></span>
       </div>
       <div class="footer-links">
+        <a href="./index.html">Início</a>
         <a href="./privacidade.html">Política de Privacidade</a>
         <a href="./termos.html">Termos de Uso</a>
       </div>
