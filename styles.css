@@ -47,6 +47,7 @@ body {
   font-family: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 img {
@@ -200,7 +201,9 @@ code {
 .eyebrow {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
+  max-width: 100%;
   padding: 6px 13px;
   border-radius: 999px;
   background: var(--ember-soft);
@@ -210,6 +213,8 @@ code {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
+  line-height: 1.35;
+  white-space: normal;
   margin-bottom: 16px;
 }
 
@@ -308,6 +313,15 @@ code {
   grid-template-columns: 1.05fr 0.95fr;
   gap: 44px;
   align-items: center;
+}
+
+.hero-grid > *,
+.pillar-grid > *,
+.steps-grid > *,
+.grid-3 > *,
+.hero-stage > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .hero-dark h1 {
@@ -421,6 +435,8 @@ code {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   padding: 14px 16px;
 }
 
@@ -1092,11 +1108,16 @@ code {
   }
 
   .hero-dark {
-    padding: 44px 0 56px;
+    padding: 40px 0 52px;
+  }
+
+  .hero-dark h1 {
+    font-size: 1.85rem;
+    overflow-wrap: break-word;
   }
 
   .section {
-    padding: 52px 0;
+    padding: 48px 0;
   }
 
   .steps-grid,
@@ -1105,6 +1126,12 @@ code {
   .totem-menu-strip,
   .stone-methods {
     grid-template-columns: 1fr;
+  }
+
+  .device-totem,
+  .device-pdv-card,
+  .ui-preview-card {
+    max-width: 100%;
   }
 
   .nav-divider {
